@@ -44,6 +44,20 @@ body {
   font-weight: bold;
   border-radius: 15px;
   text-decoration: none; /* Quitar subrayado del enlace */
+  z-index: 1000;
+}
+
+.flotante-izq {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: #ff00ee;
+  color: white;
+  padding: 13px 15px;
+  font-weight: bold;
+  border-radius: 15px;
+  text-decoration: none; /* Quitar subrayado del enlace */
+  z-index: 1000;
 }
 
 /* LAYOUT PRINCIPAL */
