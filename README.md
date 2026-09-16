@@ -49,7 +49,8 @@ No hagas commit, push, pull, merge o acciones similares sin avisarme primero.
 Antes de hacer un commit, dime qué cambios se van a guardar.
 Explícame brevemente qué significa el commit.
 Si tengo que ejecutar algún comando de Git, explícame qué hace antes de indicármelo.
-9. Objetivo principal
+9. El commit y push lo realizaras tu pero solo cuando te lo diga yo, cuando haya un comentario especifico para hacerlo.
+10. Objetivo principal
 
 El objetivo principal es terminar el proyecto mientras aprendo a hacerlo.
 
